@@ -51,7 +51,6 @@ The overall software-to-hardware execution flow is illustrated below.
 
 ## Repository Structure
 
-## Repository Structure
 
 The repository organization is shown below.
 
