@@ -172,7 +172,7 @@ Once the required software has been installed (see **Prerequisites**), the entir
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/cv32e40x_baremetal_macos.git
+git clone https://github.com/bafnarishab/cv32e40x_baremetal_macos.git
 cd cv32e40x_baremetal_macos
 ```
 
