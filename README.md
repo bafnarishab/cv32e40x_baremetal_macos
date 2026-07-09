@@ -42,60 +42,20 @@ The framework consists of two major components:
 - **Software Workspace (`sw/`)** – Builds standalone bare-metal RISC-V applications using a custom linker script and startup code.
 - **Simulation Workspace (`sim/`)** – Simulates the CV32E40X processor using Verilator and executes the generated program image through a behavioral memory model.
 
-The complete execution flow is illustrated below.
+The overall software-to-hardware execution flow is illustrated below.
 
-```text
-                    Bare-Metal C Program
-                             │
-                             ▼
-                  RISC-V Cross Compiler
-                             │
-                             ▼
-                       ELF Executable
-                             │
-                             ▼
-                    Binary / HEX Image
-                             │
-                             ▼
-              Behavioral Memory (memory.sv)
-                             │
-                             ▼
-                    CV32E40X Processor
-                             │
-                             ▼
-                  Verilator Simulation
-                             │
-                             ▼
-            Benchmark & Performance Results
-```
+![Development Flow](images/development_flow.png)
 
 
 
 
 ## Repository Structure
 
-```text
-cv32e40x_baremetal_macos/
-│
-├── Makefile
-├── README.md
-├── .gitignore
-│
-├── docs/
-│   └── Project documentation
-│
-├── sim/
-│   ├── Makefile
-│   ├── cv32e40x_core_sim.flist
-│   ├── memory.sv
-│   └── tb.sv
-│
-└── sw/
-    ├── build.sh
-    ├── linker.ld
-    ├── startup.s
-    └── main.c
-```
+## Repository Structure
+
+The repository organization is shown below.
+
+![Repository Structure](images/repository_structure.png)
 
 
 
