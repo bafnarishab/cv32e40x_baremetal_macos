@@ -14,7 +14,6 @@ This repository provides everything required to compile, execute, and benchmark 
 - [Prerequisites](#prerequisites)
 - [Quick Start](#quick-start)
 - [Expected Output](#expected-output)
-- [Documentation](#documentation)
 - [License](#license)
 
 
@@ -42,9 +41,9 @@ The framework consists of two major components:
 - **Software Workspace (`sw/`)** – Builds standalone bare-metal RISC-V applications using a custom linker script and startup code.
 - **Simulation Workspace (`sim/`)** – Simulates the CV32E40X processor using Verilator and executes the generated program image through a behavioral memory model.
 
-The overall software-to-hardware execution flow and the file structure is illustrated below.
+The overall software-to-hardware execution flow and repository organization are illustrated below.
 
-![Development Flow](images/development_repo.png)
+![Development Flow](images/development_repository.png)
 
 
 
@@ -55,12 +54,12 @@ The overall software-to-hardware execution flow and the file structure is illust
 
 | Directory/File | Description |
 |----------------|-------------|
-| `docs/` | Project documentation, setup guides, architecture notes, and troubleshooting. |
 | `sim/` | RTL simulation environment including the Verilator testbench, behavioral memory model, and RTL file list. |
 | `sw/` | Bare-metal software workspace containing the application source, linker script, startup code, and software build script. |
 | `Makefile` | Top-level build system that automates software compilation and RTL simulation. |
 | `README.md` | Project overview and quick-start guide. |
 | `.gitignore` | Excludes generated binaries, waveforms, and temporary files from version control. |
+| `images/` | Contains architecture diagrams and figures used throughout the README. |
 
 
 
