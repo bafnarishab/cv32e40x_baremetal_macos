@@ -42,19 +42,12 @@ The framework consists of two major components:
 - **Software Workspace (`sw/`)** – Builds standalone bare-metal RISC-V applications using a custom linker script and startup code.
 - **Simulation Workspace (`sim/`)** – Simulates the CV32E40X processor using Verilator and executes the generated program image through a behavioral memory model.
 
-The overall software-to-hardware execution flow is illustrated below.
+The overall software-to-hardware execution flow and the file structure is illustrated below.
 
-![Development Flow](images/development_flow.png)
-
-
+![Development Flow](images/development_repo.png)
 
 
-## Repository Structure
 
-
-The repository organization is shown below.
-
-![Repository Structure](images/repository_structure.png)
 
 
 
